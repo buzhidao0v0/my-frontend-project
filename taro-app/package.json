@@ -1,0 +1,46 @@
+{
+  "name": "taro-app",
+  "version": "1.0.0",
+  "description": "学生奖项记录管理小程序",
+  "private": true,
+  "scripts": {
+    "dev:weapp": "npm run build:weapp -- --watch",
+    "build:weapp": "taro build --type weapp",
+    "dev:h5": "npm run build:h5 -- --watch",
+    "build:h5": "taro build --type h5",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "keywords": [
+    "taro",
+    "wechat",
+    "miniprogram"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tarojs/cli": "4.2.0",
+    "@tarojs/react": "4.2.0",
+    "@tarojs/runtime": "4.2.0",
+    "@tarojs/taro": "4.2.0",
+    "@tarojs/webpack5-runner": "4.2.0",
+    "echarts-for-weixin": "^1.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-refresh": "^0.14.2",
+    "sass": "^1.69.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-react": "^7.28.5",
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.6.2",
+    "@tarojs/plugin-framework-react": "^4.2.0",
+    "@tarojs/plugin-platform-h5": "^4.2.0",
+    "@tarojs/plugin-platform-weapp": "4.2.0",
+    "@types/node": "^25.8.0",
+    "@types/react": "^18.3.28",
+    "@types/react-dom": "^18.3.7",
+    "babel-preset-taro": "^4.2.0",
+    "tsconfig-paths-webpack-plugin": "^4.2.0",
+    "typescript": "~5.2.0"
+  }
+}
